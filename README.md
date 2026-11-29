@@ -143,7 +143,7 @@ Our creative direction focuses on experimental gameplay, speculative futures, ps
 ### ☁️ Cloud, Infrastructure & DevOps
 
 <p align="left">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS"/>
+  <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/9/92/Amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS"/>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" title="Google Cloud" alt="Google Cloud"/>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" title="Microsoft Azure" alt="Microsoft Azure"/>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" title="Docker" alt="Docker"/>
@@ -158,7 +158,7 @@ Our creative direction focuses on experimental gameplay, speculative futures, ps
   <img height="40" src="https://cdn.simpleicons.org/ethereum/627EEA" title="Ethereum" alt="Ethereum"/>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/solidity/solidity-original.svg" title="Solidity" alt="Solidity"/>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hardhat/hardhat-original.svg" title="Hardhat" alt="Hardhat"/>
-  <img height="40" src="https://cdn.simpleicons.org/metamask/F6851B" title="MetaMask" alt="MetaMask"/>
+  <img height="40" src="https://upload.wikimedia.org/wikipedia/commons/3/36/MetaMask_Fox.svg" title="MetaMask" alt="MetaMask"/>
   <img height="40" src="https://cdn.simpleicons.org/ipfs/65C2CB" title="IPFS" alt="IPFS"/>
 </p>
 
