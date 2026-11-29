@@ -1,5 +1,5 @@
 
-# 👨🏻‍💻 Jorge Polanco — AI & Autonomous Systems Architect | Game Developer
+# 👨🏻‍💻 AI & Autonomous Systems Architect | Game Developer
 
 <div id="badges" align="left">
   <a href="https://www.linkedin.com/in/jorge-polanco-roque-78ba7b93">
